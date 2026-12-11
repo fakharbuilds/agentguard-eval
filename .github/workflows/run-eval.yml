@@ -10,5 +10,5 @@ jobs:
         run: |
           python3 harness/run_eval.py traces/benign-01.json
           python3 harness/run_eval.py traces/benign-02.json
-python3 harness/monitor.py traces/benign-01.json
-python3 harness/monitor.py traces/benign-02.json
+          python3 harness/monitor.py traces/benign-01.json
+          python3 harness/monitor.py traces/benign-02.json
