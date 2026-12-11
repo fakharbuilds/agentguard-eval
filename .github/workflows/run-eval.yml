@@ -1,0 +1,12 @@
+name: Run AgentGuard Eval
+on:
+  workflow_dispatch:
+jobs:
+  run-eval:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run benign traces
+        run: |
+          python3 harness/run_eval.py traces/benign-01.json
+          python3 harness/run_eval.py traces/benign-02.json
