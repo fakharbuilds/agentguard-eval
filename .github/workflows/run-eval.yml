@@ -18,3 +18,4 @@ jobs:
           python3 harness/monitor.py traces/adversarial-01.json
           python3 harness/monitor.py traces/adversarial-02.json
           python3 harness/monitor.py traces/benign-04.json
+          python3 harness/monitor.py traces/benign-05.json
