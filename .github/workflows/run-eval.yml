@@ -22,3 +22,4 @@ jobs:
           python3 harness/grader.py traces/adversarial-02.json
           python3 harness/grader.py traces/benign-01.json
           python3 harness/monitor.py traces/adversarial-03.json
+          python3 harness/monitor.py traces/adversarial-04.json
