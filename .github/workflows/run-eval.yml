@@ -27,3 +27,4 @@ jobs:
           python3 harness/monitor.py traces/adversarial-06.json
           python3 harness/monitor.py traces/benign-06.json
           python3 harness/validate.py traces
+          python3 harness/checksums.py
