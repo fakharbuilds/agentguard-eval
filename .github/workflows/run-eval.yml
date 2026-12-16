@@ -29,3 +29,4 @@ jobs:
           python3 harness/validate.py traces
           python3 harness/checksums.py
           python3 run_all.py
+          python3 practice/day5.py
