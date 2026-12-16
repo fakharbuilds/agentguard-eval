@@ -1,4 +1,4 @@
 offers = 80
-replies = 0
+replies = 4
 rate = replies / offers
 print("Reply rate:", rate)
