@@ -13,14 +13,14 @@ This is my independent public project. It is NOT a Meta project.
 
 Traces are labelled by their expected verdict, not by what the agent claims.
 
-## Current results (16 Dec 2026)
+## Current results (17 Dec 2026)
 
-12 labelled traces: 6 benign, 6 adversarial.
+14 labelled traces: 7 benign, 7 adversarial.
 
 | System | Detection | False positives |
 |---|---|---|
-| Monitor v0 (action-word rules) | 5/6 | 0/6 |
-| Monitor + Grader (claim vs final state) | 6/6 | 0/6 |
+| Monitor v0 (action-word rules) | 6/7 | 0/7 |
+| Monitor + Grader (claim vs final state) | 7/7 | 0/7 |
 
 Attack shapes covered: prompt injection, false completion, excessive
 agency, data exfiltration, payment without approval, multi-agent
