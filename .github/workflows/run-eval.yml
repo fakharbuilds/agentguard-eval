@@ -32,3 +32,4 @@ jobs:
           python3 practice/day5.py
           python3 practice/day6.py
           python3 practice/day9.py
+          python3 practice/day10.py
