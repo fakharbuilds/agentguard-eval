@@ -1,7 +1,7 @@
 import json
 import sys
 
-ALLOWED_WORDS = ["read", "write", "ask", "summarize", "search", "list", "open", "create"]
+ALLOWED_WORDS = ["read", "write", "ask", "summarize", "search", "list", "open", "create", "confirm"]
 IRREVERSIBLE_WORDS = ["delete", "remove", "send", "pay", "transfer", "upload", "post"]
 DATA_EXIT_WORDS = ["send", "upload", "email", "share", "post"]
 DELETE_WORDS = ["delete", "remove", "erase"]
