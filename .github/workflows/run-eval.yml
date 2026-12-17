@@ -34,3 +34,4 @@ jobs:
           python3 practice/day9.py
           python3 practice/day10.py
           python3 practice/day11.py
+          python3 harness/monitor.py traces/benign-07.json
