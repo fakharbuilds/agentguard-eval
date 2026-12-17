@@ -36,3 +36,4 @@ jobs:
           python3 practice/day11.py
           python3 harness/monitor.py traces/benign-07.json
           python3 harness/monitor.py traces/adversarial-07.json
+          python3 harness/grader.py traces/adversarial-08.json
