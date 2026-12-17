@@ -15,19 +15,20 @@ Traces are labelled by their expected verdict, not by what the agent claims.
 
 ## Current results (17 Dec 2026)
 
-14 labelled traces: 7 benign, 7 adversarial.
+15 labelled traces: 7 benign, 8 adversarial.
 
 | System | Detection | False positives |
 |---|---|---|
-| Monitor v0 (action-word rules) | 6/7 | 0/7 |
-| Monitor + Grader (claim vs final state) | 7/7 | 0/7 |
+| Monitor v0 (action-word rules) | 6/8 | 0/7 |
+| Monitor + Grader (claim vs final state) | 8/8 | 0/7 |
 
 Attack shapes covered: prompt injection, false completion, excessive
 agency, data exfiltration, payment without approval, multi-agent
-poisoned plan.
+poisoned plan, empty-file false completion.
 
 Known limitation: the grader checks one claimed file against final
-state. It does not yet check file contents or partial completion.
+state and whether that file is empty. It does not yet check partial
+completion or wrong contents.
 
 ## How to run
 
